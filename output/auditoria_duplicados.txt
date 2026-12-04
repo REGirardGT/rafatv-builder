@@ -2,12 +2,12 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 677
+Total de decisiones: 680
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 504
-Primer canal         : 163
+Mayor puntuación     : 505
+Primer canal         : 165
 Mayor resolución     : 9
 HTTPS                : 1
 
@@ -539,10 +539,21 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Animal Planet Latin America (1080p)
+Canal: Animal Planet Latin America HD (1080p)
 Motivo: Mayor puntuación
 
 Ganador
+  Puntuación : 80
+  Dominio    : cdnbarinas.tvzamora.com
+  URL        : https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
   Puntuación : 75
   Dominio    : 190.128.214.97:64333
   URL        : http://190.128.214.97:64333/play/a01n/index.m3u8
@@ -551,18 +562,6 @@ Ganador
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 55
-  Dominio    : 15.204.246.24:8080
-  URL        : http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      -10  Canal geo-blocked
        +5  HTTP
 
 --------------------------------------------------
@@ -3441,6 +3440,33 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Cinemax Latin America HD (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : cdnbarinas.tvzamora.com
+  URL        : https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 70
+  Dominio    : streaming.onnethn.com
+  URL        : https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: City Channel HD (1080p)
 Motivo: Mayor puntuación
 
@@ -5550,18 +5576,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: FOX
+Canal: FOX (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 50
-  Dominio    : lilac19.pontiscloud.com
-  URL        : https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
+  Puntuación : 75
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a1t9/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+      +30  Calidad 1080p
+       +5  HTTP
 
 Perdedor
   Puntuación : 45
@@ -5575,18 +5602,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: FOX
+Canal: FOX (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 50
-  Dominio    : lilac19.pontiscloud.com
-  URL        : https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
+  Puntuación : 75
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a1t9/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+      +30  Calidad 1080p
+       +5  HTTP
 
 Perdedor
   Puntuación : 45
@@ -6306,6 +6334,60 @@ Perdedor
       +10  Logo
        +5  Calidad SD
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: HBO Family Latin America HD (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : cdnbarinas.tvzamora.com
+  URL        : https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 75
+  Dominio    : 45.171.64.30:6060
+  URL        : http://45.171.64.30:6060/play/a00k/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: HBO Latin America (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 80
+  Dominio    : cdnbarinas.tvzamora.com
+  URL        : https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 80
+  Dominio    : streaming.onnethn.com
+  URL        : https://streaming.onnethn.com/HBO/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -8631,33 +8713,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Mult (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 31.148.48.15
-  URL        : http://31.148.48.15/Mult_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 60
-  Dominio    : s7.merlive.am
-  URL        : http://s7.merlive.am/Mult/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: My TV (Bangladesh) (480p)
 Motivo: Primer canal
 
@@ -9984,8 +10039,8 @@ Ganador
 
 Perdedor
   Puntuación : 45
-  Dominio    : s7.merlive.am
-  URL        : http://s7.merlive.am/Nickelodeon/index.m3u8
+  Dominio    : stream.mcquack.net
+  URL        : http://stream.mcquack.net/443/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -17243,6 +17298,31 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Viasat Kino (Romania) (576i)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 45
+  Dominio    : 91.235.165.117:8001
+  URL        : http://91.235.165.117:8001/play/a055/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 138.201.201.47
+  URL        : http://138.201.201.47/playlist.php?id=viasat_kino
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
 
 --------------------------------------------------
 
