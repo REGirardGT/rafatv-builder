@@ -2,12 +2,12 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 684
+Total de decisiones: 695
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 508
-Primer canal         : 166
+Mayor puntuación     : 518
+Primer canal         : 167
 Mayor resolución     : 9
 HTTPS                : 1
 
@@ -320,6 +320,32 @@ Perdedor
   Puntuación : 50
   Dominio    : agrotv.streamnet.ro
   URL        : https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Ahora TV (Dominican Republic) (1080p) [Not 24/7]
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : stream.haislin.com
+  URL        : https://stream.haislin.com/ahoratv/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : tv.mediacp.eu
+  URL        : https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -2257,6 +2283,32 @@ Ganador
 
 Perdedor
   Puntuación : 45
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a1x9/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Canal 6 (Costa Rica) (720p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 65
+  Dominio    : 45.5.118.188:8000
+  URL        : http://45.5.118.188:8000/play/a02x/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
   Dominio    : 138.117.4.70:8075
   URL        : http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
   Detalle:
@@ -2267,24 +2319,50 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Canal 10 (Costa Rica) (720p) [Not 24/7]
-Motivo: Primer canal
+Canal: Canal 9 (Switzerland) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 70
-  Dominio    : acceso.mediosdecostarica.com:3606
-  URL        : https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8
+  Puntuación : 80
+  Dominio    : livehd.vedge.infomaniak.com
+  URL        : https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +20  Calidad 720p
+      +30  Calidad 1080p
       +10  HTTPS
 
 Perdedor
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Canal 10 (El Salvador) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a1xa/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
   Puntuación : 70
-  Dominio    : 5ca3e84a76d30.streamlock.net
-  URL        : https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
+  Dominio    : acceso.mediosdecostarica.com:3606
+  URL        : https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -2294,19 +2372,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Canal 10 (Costa Rica) (720p) [Not 24/7]
+Canal: Canal 10 (El Salvador) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 70
-  Dominio    : acceso.mediosdecostarica.com:3606
-  URL        : https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8
+  Puntuación : 75
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a1xa/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
+      +30  Calidad 1080p
+       +5  HTTP
 
 Perdedor
   Puntuación : 50
@@ -4128,10 +4206,20 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Discovery Channel (Bulgaria)
-Motivo: Primer canal
+Canal: Discovery Channel (Denmark)
+Motivo: Mayor puntuación
 
 Ganador
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+Perdedor
   Puntuación : 45
   Dominio    : 213.91.179.28:8000
   URL        : http://213.91.179.28:8000/play/a044
@@ -4140,6 +4228,21 @@ Ganador
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: Discovery Channel (Denmark)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
 
 Perdedor
   Puntuación : 45
@@ -4153,18 +4256,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Discovery Channel (Bulgaria)
-Motivo: Primer canal
+Canal: Discovery Channel (Denmark)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : 213.91.179.28:8000
-  URL        : http://213.91.179.28:8000/play/a044
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-       +5  HTTP
+      +10  HTTPS
 
 Perdedor
   Puntuación : 45
@@ -4193,14 +4296,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 45
-  Dominio    : 213.91.179.28:8000
-  URL        : http://213.91.179.28:8000/play/a044
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -4364,13 +4467,38 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Disney Channel (Bulgaria) (576i)
+Canal: Disney Channel (Belgium)
 Motivo: Primer canal
 
 Ganador
   Puntuación : 45
+  Dominio    : 93.92.17.139:9981
+  URL        : http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
   Dominio    : 87.120.179.187:8000
   URL        : http://87.120.179.187:8000/play/a010
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Disney Channel (Belgium)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 45
+  Dominio    : 93.92.17.139:9981
+  URL        : http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -4404,8 +4532,8 @@ Ganador
 
 Perdedor
   Puntuación : 45
-  Dominio    : 87.120.179.187:8000
-  URL        : http://87.120.179.187:8000/play/a010
+  Dominio    : 93.92.17.139:9981
+  URL        : http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -4831,6 +4959,33 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: DMAX (Italy) (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 80
+  Dominio    : streaming.aurora.enhanced.live
+  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 80
+  Dominio    : raw.githubusercontent.com
+  URL        : https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -5310,6 +5465,31 @@ Perdedor
       +10  Logo
       +15  Calidad HD
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Eurosport (Norway)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 103.253.74.210:7070
+  URL        : http://103.253.74.210:7070/stream/122/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -6668,12 +6848,13 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 35
+  Puntuación : 45
   Dominio    : 213.91.179.28:8000
   URL        : http://213.91.179.28:8000/play/a0c1
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
+      +10  Logo
        +5  HTTP
 
 --------------------------------------------------
@@ -7224,6 +7405,32 @@ Ganador
        +5  HTTP
 
 Perdedor
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Investigation Discovery (Russia) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : stream.mcquack.net
+  URL        : http://stream.mcquack.net/205/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
   Puntuación : 65
   Dominio    : 212.5.144.156:8080
   URL        : http://212.5.144.156:8080/id/index.m3u8
@@ -7526,6 +7733,31 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Kanal 5 (Denmark)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : s2.teve.mk
+  URL        : https://s2.teve.mk/tvstanici/2/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: Kanal D (Turkiye) (1080p)
 Motivo: Mayor puntuación
 
@@ -7764,13 +7996,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: KTV (South Korea) (1080p)
+Canal: KTV (Serbia) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : hlive.ktv.go.kr
-  URL        : https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+  Dominio    : ktvuzivo.rs
+  URL        : https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -7791,13 +8023,40 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: KTV (South Korea) (1080p)
+Canal: KTV (Serbia) (1080p)
 Motivo: Primer canal
 
 Ganador
   Puntuación : 80
+  Dominio    : ktvuzivo.rs
+  URL        : https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 80
   Dominio    : hlive.ktv.go.kr
   URL        : https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: KTV (Serbia) (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 80
+  Dominio    : ktvuzivo.rs
+  URL        : https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -8973,6 +9232,32 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: National Geographic (Croatia) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 176.61.157.250
+  URL        : http://176.61.157.250/NationalGeographic/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -15807,6 +16092,32 @@ Ganador
       +10  HTTPS
 
 Perdedor
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: TV3 (Ghana) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : cdn.adesaplus.com
+  URL        : https://cdn.adesaplus.com/TV3/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
   Puntuación : 75
   Dominio    : stream.mcquack.net
   URL        : http://stream.mcquack.net/29/index.m3u8
@@ -16714,33 +17025,6 @@ Perdedor
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
-
---------------------------------------------------
-
-Canal: TVN (Dominican Republic) (1080p) [Not 24/7]
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : 5790d294af2dc.streamlock.net
-  URL        : https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 70
-  Dominio    : bcovlive-a.akamaihd.net
-  URL        : https://bcovlive-a.akamaihd.net/628aecb4fccb4c52b4f9c8d5cc57fb73/us-west-2/6058004209001/playlist_dvr.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
 
 --------------------------------------------------
 
