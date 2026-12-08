@@ -2,12 +2,12 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 695
+Total de decisiones: 651
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 518
-Primer canal         : 167
+Mayor puntuación     : 483
+Primer canal         : 158
 Mayor resolución     : 9
 HTTPS                : 1
 
@@ -328,6 +328,33 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Agro TV (Turkiye) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : agro.fatihdemirsoy.com:8181
+  URL        : https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 70
+  Dominio    : live-evg8.tv360.bitel.com.pe
+  URL        : https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: Ahora TV (Dominican Republic) (1080p) [Not 24/7]
 Motivo: Mayor puntuación
 
@@ -351,33 +378,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: Al Jazeera English (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : live-hls-apps-aje-fa.getaj.net
-  URL        : https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 60
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/131/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -511,18 +511,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Animal Planet (Russia) (1080p)
+Canal: Animal Planet (United States) (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/114/index.m3u8
+  Puntuación : 65
+  Dominio    : 23.237.104.106:8080
+  URL        : http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
+      +20  Calidad 720p
        +5  HTTP
 
 Perdedor
@@ -533,33 +533,6 @@ Perdedor
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Animal Planet (Russia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/114/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 65
-  Dominio    : 23.237.104.106:8080
-  URL        : http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
        +5  HTTP
 
 --------------------------------------------------
@@ -857,33 +830,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: ATV (Armenia) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/36/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : 212.186.45.34:9981
-  URL        : http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: ATV (Belgium) (1080p)
 Motivo: Mayor puntuación
 
@@ -900,8 +846,8 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/36/index.m3u8
+  Dominio    : 212.186.45.34:9981
+  URL        : http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -1816,33 +1762,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: BRIDGE Deluxe (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 31.148.48.15
-  URL        : http://31.148.48.15/Bridge_TV_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 60
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/92/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: BRTV (Indonesia) (720p)
 Motivo: Mayor puntuación
 
@@ -2051,32 +1970,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: BTV (Indonesia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : lnd0t3b922.tenbytecdn.com
-  URL        : https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/35/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -3039,7 +2932,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: Channel 5 (Thailand) (1080p)
-Motivo: Mayor puntuación
+Motivo: Primer canal
 
 Ganador
   Puntuación : 80
@@ -3053,15 +2946,15 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/291/index.m3u8
+  Puntuación : 80
+  Dominio    : api-tv.ipnet.ua
+  URL        : https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -3080,14 +2973,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/27/index.m3u8
+  Puntuación : 50
+  Dominio    : fs.uplink.kz
+  URL        : https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -3304,19 +3197,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Channel 13 (Israel) (1080p)
+Canal: Channel 13 (Israel) (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/295/index.m3u8
+  Puntuación : 70
+  Dominio    : d2xg1g9o5vns8m.cloudfront.net
+  URL        : https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
+      +20  Calidad 720p
+      +10  HTTPS
 
 Perdedor
   Puntuación : 50
@@ -3327,33 +3220,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: Channel 24 (Ukraine) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : streamvideol1.luxnet.ua
-  URL        : https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/42/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -4402,33 +4268,6 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/177/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Discovery Channel (Italy) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : streaming.aurora.enhanced.live
-  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 75
   Dominio    : 23.237.104.27:8080
   URL        : http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
   Detalle:
@@ -4860,8 +4699,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 65
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/dmaxX/index.m3u8
+  Dominio    : wer.hopslan.com
+  URL        : https://wer.hopslan.com/dmaxX/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -4898,8 +4737,8 @@ Ganador
 
 Perdedor
   Puntuación : 65
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/dmaxX/index.m3u8
+  Dominio    : wer.hopslan.com
+  URL        : https://wer.hopslan.com/dmaxX/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -4989,40 +4828,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Dom kino Premium (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : 31.148.48.15
-  URL        : http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/108/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Dorama (1080p)
+Canal: Dom kino Premium HD (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
+  Dominio    : fs.uplink.kz
+  URL        : https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -5032,8 +4844,8 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/412/index.m3u8
+  Dominio    : 31.148.48.15
+  URL        : http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -5493,32 +5305,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Evrokino HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/385/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 176.118.197.101
-  URL        : http://176.118.197.101/Evrokino/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: EWTN (Germany) (720p)
 Motivo: Mayor puntuación
 
@@ -5796,33 +5582,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/298/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Food Network (Italy) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : streaming.aurora.enhanced.live
-  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 65
   Dominio    : 23.237.104.106:8080
   URL        : http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
@@ -5853,32 +5612,6 @@ Perdedor
   Puntuación : 45
   Dominio    : 92.114.85.87:8015
   URL        : http://92.114.85.87:8015/play/a00a/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: FOX (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 186.33.57.100:8000
-  URL        : http://186.33.57.100:8000/play/a1t9/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/182/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -6386,31 +6119,6 @@ Perdedor
       +10  Logo
       +15  Calidad HD
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: H!t Music Channel (Hungary) (480p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 45
-  Dominio    : hitmusic.hu
-  URL        : http://hitmusic.hu/hitmusic.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 91.235.165.117:8001
-  URL        : http://91.235.165.117:8001/play/a01e/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -7208,32 +6916,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: ICTV (Ukraine) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/158/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : goliveafrica.media:9998
-  URL        : https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Impact TV (Romania) (1080p)
 Motivo: Mayor puntuación
 
@@ -7364,19 +7046,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Investigation Discovery (Russia) (1080p)
+Canal: Investigation Discovery (Sweden)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/205/index.m3u8
+  Puntuación : 50
+  Dominio    : bygeremixd.alwaysdata.net
+  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
+      +10  HTTPS
 
 Perdedor
   Puntuación : 45
@@ -7390,18 +7071,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Investigation Discovery (Russia) (1080p)
+Canal: Investigation Discovery (United States) (1080p) [Geo-blocked]
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/205/index.m3u8
+  Puntuación : 65
+  Dominio    : 212.5.144.156:8080
+  URL        : http://212.5.144.156:8080/id/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
+      -10  Canal geo-blocked
        +5  HTTP
 
 Perdedor
@@ -7413,34 +7095,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: Investigation Discovery (Russia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/205/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 65
-  Dominio    : 212.5.144.156:8080
-  URL        : http://212.5.144.156:8080/id/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      -10  Canal geo-blocked
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -7837,59 +7491,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Kineko (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : 31.148.48.15
-  URL        : http://31.148.48.15/Kineko_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : s7.merlive.am
-  URL        : http://s7.merlive.am/kineko/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Kino 1 (Ukraine) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/395/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : kino-1.catcast.tv
-  URL        : http://kino-1.catcast.tv/content/38617/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Kino TV HD (1080p)
 Motivo: Mayor puntuación
 
@@ -7913,32 +7514,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Kinomix HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : s7.merlive.am
-  URL        : http://s7.merlive.am/Kinomix/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 93.170.254.17
-  URL        : http://93.170.254.17/Kinomiks/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
        +5  HTTP
 
 --------------------------------------------------
@@ -7985,14 +7560,14 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/26/index.m3u8
+  Puntuación : 50
+  Dominio    : fs.uplink.kz
+  URL        : https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -8389,33 +7964,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +15  Calidad HD
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: M2 (Hungary) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : 88.212.7.14
-  URL        : http://88.212.7.14/live/m2_hun/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/330/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
        +5  HTTP
 
 --------------------------------------------------
@@ -9157,32 +8705,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nano HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 185.23.80.23:8080
-  URL        : http://185.23.80.23:8080/NANO_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/419/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: National Geographic (Croatia) (1080p)
 Motivo: Mayor puntuación
 
@@ -9709,32 +9231,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nauka (Russia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 31.148.48.15
-  URL        : http://31.148.48.15/Nauka_2.0/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/403/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Neo TV (Peru) (720p)
 Motivo: Mayor puntuación
 
@@ -9982,14 +9478,14 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/220/index.m3u8
+  Puntuación : 50
+  Dominio    : stream8.cinerama.uz
+  URL        : https://stream8.cinerama.uz/1501/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -10402,32 +9898,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/443/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Nickelodeon (Poland) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : vavoorender-vuzs.onrender.com
-  URL        : https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 50
   Dominio    : cache0.wonvt.st
   URL        : https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
@@ -10753,19 +10223,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: NTN (Ukraine) (1080p)
+Canal: NTN (Ukraine) (1080i)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/326/index.m3u8
+  Puntuación : 80
+  Dominio    : cdn15.live-tv.cloud
+  URL        : https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      +10  HTTPS
 
 Perdedor
   Puntuación : 70
@@ -11048,32 +10518,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Ohotnik i rybolov HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/194/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Oli TV (Chile) (1080p)
 Motivo: Primer canal
 
@@ -11313,6 +10757,32 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Paramount Network (Poland) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : guard.sekobes.workers.dev
+  URL        : https://guard.sekobes.workers.dev/?url=https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3390498693
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 195.184.91.188:8080
+  URL        : http://195.184.91.188:8080/play/14/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -11913,32 +11383,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Priklyucheniya HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/198/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Prima (Russia) (1080p)
 Motivo: Mayor puntuación
 
@@ -12230,7 +11674,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: Qazaqstan (1080p)
-Motivo: Mayor puntuación
+Motivo: Primer canal
 
 Ganador
   Puntuación : 80
@@ -12244,15 +11688,15 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/71/index.m3u8
+  Puntuación : 80
+  Dominio    : qazaqstantv-stream.qazcdn.com
+  URL        : https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -12737,33 +12181,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: RTG TV HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : s7.merlive.am
-  URL        : http://s7.merlive.am/rtgtv/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 65
-  Dominio    : 31.148.48.15
-  URL        : http://31.148.48.15/RTG_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: RTL (Germany)
 Motivo: Mayor puntuación
 
@@ -12820,8 +12237,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 65
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/superX/index.m3u8
+  Dominio    : wer.hopslan.com
+  URL        : https://wer.hopslan.com/superX/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -12846,8 +12263,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 65
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/rtl2q/index.m3u8
+  Dominio    : wer.hopslan.com
+  URL        : https://wer.hopslan.com/3/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -13232,32 +12649,6 @@ Perdedor
   Puntuación : 50
   Dominio    : jmp2.uk
   URL        : https://jmp2.uk/plu-6512d72b473a540008592be5.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Salt TV (Ukraine) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/398/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : stream.salttelevision.com
-  URL        : https://stream.salttelevision.com/hls/stream.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -13951,31 +13342,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Sport 1 (Hungary)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 45
-  Dominio    : 88.212.7.14
-  URL        : http://88.212.7.14/live/sport1_hun/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/391/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Sport2 HD
 Motivo: Mayor puntuación
 
@@ -14019,32 +13385,6 @@ Perdedor
   Puntuación : 45
   Dominio    : rpprod.hbbtv.cdn.cra.cz:8080
   URL        : http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Sport 2 (Ukraine) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/392/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 88.212.7.14
-  URL        : http://88.212.7.14/live/sport2_hun/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14239,32 +13579,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Star Channel (Colombia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 190.61.47.54:8000
-  URL        : http://190.61.47.54:8000/play/a035/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 92.36.202.5:10001
-  URL        : http://92.36.202.5:10001/play/a01s
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Star Crime (Bulgaria)
 Motivo: Primer canal
 
@@ -14290,31 +13604,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Star Crime (Bulgaria)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 45
-  Dominio    : 213.91.179.28:8000
-  URL        : http://213.91.179.28:8000/play/a0cs
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 92.36.202.5:10001
-  URL        : http://92.36.202.5:10001/play/a02o
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Star Life (Bulgaria)
 Motivo: Primer canal
 
@@ -14332,56 +13621,6 @@ Perdedor
   Puntuación : 45
   Dominio    : znty.dyndns.org:5010
   URL        : http://znty.dyndns.org:5010/hls/foxlife.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Star Life (Bulgaria)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 45
-  Dominio    : 213.91.179.28:8000
-  URL        : http://213.91.179.28:8000/play/a0cr
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 92.36.202.5:10001
-  URL        : http://92.36.202.5:10001/play/a02n
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Star Movies (Portugal)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 45
-  Dominio    : znty.dyndns.org:5010
-  URL        : http://znty.dyndns.org:5010/hls/foxm.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 92.36.202.5:10001
-  URL        : http://92.36.202.5:10001/play/a01o
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14439,32 +13678,6 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: STS HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/138/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 31.148.5.241
-  URL        : http://31.148.5.241/kanal_13/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -14545,33 +13758,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Subbota! (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : bl.rutube.ru
-  URL        : https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/269/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
        +5  HTTP
 
 --------------------------------------------------
@@ -15103,59 +14289,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TERRA (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : s7.merlive.am
-  URL        : http://s7.merlive.am/TerraHD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/402/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: That's 70s (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : jmp2.uk
-  URL        : https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : 92.114.85.72:8000
-  URL        : http://92.114.85.72:8000/play/a0lc
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  Calidad SD
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: The Fishing & Hunting Channel HD
 Motivo: Mayor puntuación
 
@@ -15241,8 +14374,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 50
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/tlcX/index.m3u8
+  Dominio    : wer.hopslan.com
+  URL        : https://wer.hopslan.com/tlcX/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -15266,8 +14399,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 50
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/tlcX/index.m3u8
+  Dominio    : wer.hopslan.com
+  URL        : https://wer.hopslan.com/tlcX/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -15291,8 +14424,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 50
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/tlcX/index.m3u8
+  Dominio    : wer.hopslan.com
+  URL        : https://wer.hopslan.com/tlcX/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -15308,32 +14441,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: TLC (Russia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/168/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : s6.hopslan.com
-  URL        : https://s6.hopslan.com/tlcX/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -15442,32 +14549,6 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
       -10  Canal geo-blocked
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: TNT International SD (480p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 55
-  Dominio    : cdn4.skygo.mn
-  URL        : https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  Calidad SD
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 91.228.35.249:8001
-  URL        : http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
        +5  HTTP
 
 --------------------------------------------------
@@ -15646,32 +14727,6 @@ Perdedor
   Puntuación : 45
   Dominio    : 92.114.85.87:8011
   URL        : http://92.114.85.87:8011/play/a00d/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Travel Channel (Russia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/231/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 88.212.15.50
-  URL        : http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -16118,33 +15173,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/29/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: TV3 (Ghana) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : cdn.adesaplus.com
-  URL        : https://cdn.adesaplus.com/TV3/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 70
   Dominio    : customer-ezarl905qqr949qs.cloudflarestream.com
   URL        : https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8
@@ -16185,18 +15213,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TV4 (Algeria) (720p)
+Canal: TV4 (Poland) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 65
-  Dominio    : 91.228.35.249:8001
-  URL        : http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0
+  Puntuación : 75
+  Dominio    : 46.149.222.219:18002
+  URL        : http://46.149.222.219:18002/tv4hd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +20  Calidad 720p
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
@@ -16226,33 +15254,6 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 65
-  Dominio    : 91.228.35.249:8001
-  URL        : http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: TV4 (Poland) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 46.149.222.219:18002
-  URL        : http://46.149.222.219:18002/tv4hd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
   Puntuación : 50
   Dominio    : cdn3.wowza.com
   URL        : https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
@@ -16261,58 +15262,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: TV6 (Poland) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 57.128.210.196:8080
-  URL        : http://57.128.210.196:8080/160/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/375/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: TV8 (Italy) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 65
-  Dominio    : 102.129.186.182:81
-  URL        : http://102.129.186.182:81/tv8/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/374/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -16679,32 +15628,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: TV-3 HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/136/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 31.148.5.241
-  URL        : http://31.148.5.241/kanal_15/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -18212,33 +17135,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Zhivaya priroda (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/83/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/225/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Zoom (Colombia) (1080p)
 Motivo: Mayor puntuación
 
@@ -18263,59 +17159,6 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: Zoom (Colombia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 138.121.15.230:9002
-  URL        : http://138.121.15.230:9002/ZOOM/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/377/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Zoom (Colombia) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : 138.121.15.230:9002
-  URL        : http://138.121.15.230:9002/ZOOM/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : stream.mcquack.net
-  URL        : http://stream.mcquack.net/327/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
 
 --------------------------------------------------
 
