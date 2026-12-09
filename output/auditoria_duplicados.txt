@@ -2,13 +2,13 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 651
+Total de decisiones: 653
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 483
+Mayor puntuación     : 484
 Primer canal         : 158
-Mayor resolución     : 9
+Mayor resolución     : 10
 HTTPS                : 1
 
 ==================================================
@@ -115,32 +115,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: .red HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 178.134.1.158:8081
-  URL        : http://178.134.1.158:8081/red/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 5.188.159.128:8070
-  URL        : http://5.188.159.128:8070/RED/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -1142,19 +1116,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: AXN CEE Romania HD (576i)
+Canal: AXN CEE Romania HD (1080i)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 65
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+  Puntuación : 75
+  Dominio    : 92.83.151.161:8808
+  URL        : http://92.83.151.161:8808/play/a049/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +15  Calidad HD
-      +10  HTTPS
+      +30  Calidad 1080p
+       +5  HTTP
 
 Perdedor
   Puntuación : 50
@@ -4047,6 +4021,32 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Digi Sport 3 HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 92.83.151.161:8808
+  URL        : http://92.83.151.161:8808/play/a048/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 50
+  Dominio    : rundle.tv
+  URL        : https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: Discovery Channel (Bulgaria)
 Motivo: Primer canal
 
@@ -5564,6 +5564,33 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Food Network (Italy) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : streaming.aurora.enhanced.live
+  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 75
+  Dominio    : 92.83.151.161:8808
+  URL        : http://92.83.151.161:8808/play/a050/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -8944,6 +8971,33 @@ Perdedor
 --------------------------------------------------
 
 Canal: National Geographic (Croatia) (1080p)
+Motivo: Mayor resolución
+
+Ganador
+  Puntuación : 75
+  Dominio    : 176.61.157.250
+  URL        : http://176.61.157.250/NationalGeographic/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 75
+  Dominio    : 92.83.151.161:8808
+  URL        : http://92.83.151.161:8808/play/a042/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: National Geographic (Croatia) (1080p)
 Motivo: Primer canal
 
 Ganador
@@ -11406,84 +11460,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Prima Sport 1 HD
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 65
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 91.235.165.117:8001
-  URL        : http://91.235.165.117:8001/play/a07x/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Prima Sport 2 HD
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 65
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 91.235.165.117:8001
-  URL        : http://91.235.165.117:8001/play/a07y/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Prima Sport 3 HD
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 65
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 91.235.165.117:8001
-  URL        : http://91.235.165.117:8001/play/a07z/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
        +5  HTTP
 
 --------------------------------------------------
@@ -13998,32 +13974,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Telecosta (Guatemala) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : tv91.hostingnuclear.com:19360
-  URL        : https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : telecosta.botlife.app
-  URL        : https://telecosta.botlife.app/memfs/6ba9dc9a-aff4-4e4e-9466-a9f0c714b60b.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Telefuturo (Paraguay) (1080p)
 Motivo: Mayor puntuación
 
@@ -15699,8 +15649,8 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : 45.224.97.181:9999
-  URL        : http://45.224.97.181:9999/TVC/index.m3u8
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a19k/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -16027,6 +15977,84 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       -10  Canal geo-blocked
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: TVR 1 HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : hls01ns.antenaplay.ro
+  URL        : https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : tvr-1.lg.mncdn.com
+  URL        : https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: TVR 2 HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : hls02ns.antenaplay.ro
+  URL        : https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : tvr-2.lg.mncdn.com
+  URL        : https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: TVR 3 HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : hls01ns.antenaplay.ro
+  URL        : https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : tvr-3.lg.mncdn.com
+  URL        : https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
       +10  HTTPS
 
 --------------------------------------------------
@@ -16399,6 +16427,33 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: UTV (Czech Republic) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : vysilani.zaktv.cz
+  URL        : https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 75
+  Dominio    : 92.83.151.161:8808
+  URL        : http://92.83.151.161:8808/play/a054/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
 
 --------------------------------------------------
 
