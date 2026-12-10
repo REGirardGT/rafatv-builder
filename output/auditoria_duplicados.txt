@@ -2,12 +2,12 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 653
+Total de decisiones: 639
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 484
-Primer canal         : 158
+Mayor puntuación     : 473
+Primer canal         : 155
 Mayor resolución     : 10
 HTTPS                : 1
 
@@ -2398,6 +2398,33 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Canal C (720p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 70
+  Dominio    : edge.teveo.net
+  URL        : https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 65
+  Dominio    : vs20.live.opencaster.com
+  URL        : https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +15  Calidad HD
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: Canale 5 HD (1080p)
 Motivo: Mayor puntuación
 
@@ -3358,7 +3385,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: Cinema (Mongolia) (1080p)
-Motivo: Primer canal
+Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
@@ -3372,15 +3399,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
+  Puntuación : 45
+  Dominio    : flussonic.linkintel.ru
+  URL        : http://flussonic.linkintel.ru/cinema/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -3622,32 +3648,6 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Comedy Central (France) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : r.eu.cdn-redge.media
-  URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/comedi/usergenrx7zo1kr.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -4112,31 +4112,6 @@ Ganador
 
 Perdedor
   Puntuación : 45
-  Dominio    : 192.99.186.30
-  URL        : http://192.99.186.30/stream/68/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Discovery Channel (Denmark)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
   Dominio    : 88.212.7.14
   URL        : http://88.212.7.14/live/discovery_hungary/index.m3u8
   Detalle:
@@ -4223,32 +4198,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Discovery Channel (Italy) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : streaming.aurora.enhanced.live
-  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -5748,32 +5697,6 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
        +5  HTTP
-
---------------------------------------------------
-
-Canal: FTV (Bolivia) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : master.tucableip.com
-  URL        : https://master.tucableip.com/ftvhd/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1018/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -7284,31 +7207,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: JimJam (Romania) (576p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 88.212.7.14
-  URL        : http://88.212.7.14/live/jim_jam_hun/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Judge Judy (Germany)
 Motivo: Primer canal
 
@@ -8179,21 +8077,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Mega (Spain) (1080p)
-Motivo: Mayor puntuación
+Canal: Mega (Chile) (1080p)
+Motivo: Primer canal
 
 Ganador
-  Puntuación : 80
-  Dominio    : cdn.jsdelivr.net
-  URL        : https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 75
   Dominio    : tr.live.clarovtrcdn.vtrplay.com
   URL        : http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
@@ -8203,49 +8090,6 @@ Perdedor
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Mega (Spain) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 80
-  Dominio    : cdn.jsdelivr.net
-  URL        : https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ignac16.github.io
-  URL        : https://ignac16.github.io/voxel-tv-streams/mega.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Mega (Spain) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : cdn.jsdelivr.net
-  URL        : https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
 
 Perdedor
   Puntuación : 75
@@ -8417,21 +8261,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Mir (1080p)
+Canal: Mir HD (1080p) [Not 24/7]
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 75
   Dominio    : hls.mirtv.cdnvideo.ru
   URL        : http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
@@ -8441,6 +8274,17 @@ Perdedor
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
+
+Perdedor
+  Puntuación : 70
+  Dominio    : cdn4.skygo.mn
+  URL        : https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -9518,32 +9362,6 @@ Perdedor
 --------------------------------------------------
 
 Canal: Nick Jr. (Italy) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 65
-  Dominio    : 102.129.186.182:81
-  URL        : http://102.129.186.182:81/nick/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1501/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Nick Jr. (Italy) (720p)
 Motivo: Primer canal
 
 Ganador
@@ -10223,60 +10041,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nova (Serbia) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 80
-  Dominio    : best-str.umn.cdn.united.cloud
-  URL        : https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : cdn.jsdelivr.net
-  URL        : https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Nova (Serbia) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 80
-  Dominio    : best-str.umn.cdn.united.cloud
-  URL        : https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ignac16.github.io
-  URL        : https://ignac16.github.io/voxel-tv-streams/nova.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: NTN (Ukraine) (1080i)
 Motivo: Mayor puntuación
 
@@ -10465,7 +10229,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
-Motivo: Primer canal
+Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
@@ -10479,15 +10243,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8
+  Puntuación : 45
+  Dominio    : 31.148.5.241
+  URL        : http://31.148.5.241/kanal_4/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -12529,18 +12292,18 @@ Perdedor
 --------------------------------------------------
 
 Canal: Russia-1 (1080p)
-Motivo: Mayor puntuación
+Motivo: Primer canal
 
 Ganador
-  Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
+  Puntuación : 75
+  Dominio    : live-gtrk.smotrim.ru
+  URL        : http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-      +10  HTTPS
+       +5  HTTP
 
 Perdedor
   Puntuación : 75
@@ -12560,8 +12323,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8
+  Dominio    : stream.smotrim.ru
+  URL        : https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -13395,33 +13158,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Sport (Uzbekistan) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 75
-  Dominio    : 88.212.15.50
-  URL        : http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Star Channel (Chile) (720p)
 Motivo: Mayor puntuación
 
@@ -13738,31 +13474,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Sundance TV (Spain)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : cdn.stmify.com
-  URL        : https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 92.114.85.87:8003
-  URL        : http://92.114.85.87:8003/play/a004/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Super Canal (Dominican Republic) (1080p) [Not 24/7]
 Motivo: Mayor puntuación
 
@@ -13921,21 +13632,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Telecafe (Russia) (1080p)
+Canal: Telecafe (Colombia) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : stream8.cinerama.uz
-  URL        : https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 75
   Dominio    : 138.121.15.230:9002
   URL        : http://138.121.15.230:9002/TELECAFE/index.m3u8
@@ -13945,6 +13645,17 @@ Perdedor
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
+
+Perdedor
+  Puntuación : 70
+  Dominio    : cdn4.skygo.mn
+  URL        : https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -16524,32 +16235,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vexplr/usergenrnd7ke5lgt.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Viasat Explore (Bulgaria) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : shift03.isp.bg
-  URL        : https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 45
   Dominio    : dtv.vol.net.ua
   URL        : http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
@@ -16610,32 +16295,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Viasat History (Bulgaria) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : shift03.isp.bg
-  URL        : https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -16740,32 +16399,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Viasat Nature (Bulgaria) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : shift03.isp.bg
-  URL        : https://shift03.isp.bg/ViasatNature_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
