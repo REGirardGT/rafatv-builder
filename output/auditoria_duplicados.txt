@@ -2,12 +2,12 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 654
+Total de decisiones: 651
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 493
-Primer canal         : 150
+Mayor puntuación     : 492
+Primer canal         : 148
 Mayor resolución     : 10
 HTTPS                : 1
 
@@ -595,13 +595,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Antena 7 HD (1080p) [Not 24/7]
+Canal: Antena 7 HD (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : hls.tvabierta.net
-  URL        : https://hls.tvabierta.net/hls/007.m3u8
+  Dominio    : ddycmnicl95kp.cloudfront.net
+  URL        : https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -611,8 +611,8 @@ Ganador
 
 Perdedor
   Puntuación : 50
-  Dominio    : alba-do-antena7-antena7.stream.mediatiquestream.com
-  URL        : https://alba-do-antena7-antena7.stream.mediatiquestream.com/index.m3u8
+  Dominio    : d1jagpxpm5efql.cloudfront.net
+  URL        : https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -621,28 +621,29 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Antena 21 HD (720p) [Not 24/7]
+Canal: Antena 21 HD (1080p)
 Motivo: Mayor puntuación
 
 Ganador
+  Puntuación : 80
+  Dominio    : ddycmnicl95kp.cloudfront.net
+  URL        : https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
   Puntuación : 70
-  Dominio    : hls.tvabierta.net
-  URL        : https://hls.tvabierta.net/hls/021.m3u8
+  Dominio    : cdn4.wind.do
+  URL        : https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : alba-do-antena7-c21.stream.mediatiquestream.com
-  URL        : https://alba-do-antena7-c21.stream.mediatiquestream.com/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
       +10  HTTPS
 
 --------------------------------------------------
@@ -8226,18 +8227,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Love Nature (1080p)
+Canal: Love Nature (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : aegis-cloudfront-1.tubi.video
-  URL        : https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+  Puntuación : 70
+  Dominio    : jmp2.uk
+  URL        : https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
+      +20  Calidad 720p
       +10  HTTPS
 
 Perdedor
@@ -8253,21 +8254,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Love Nature (1080p)
-Motivo: Primer canal
+Canal: Love Nature HD (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : aegis-cloudfront-1.tubi.video
-  URL        : https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 80
   Dominio    : mumbai-edge.smartplaytv.in
   URL        : https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
@@ -8276,6 +8266,17 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 70
+  Dominio    : jmp2.uk
+  URL        : https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
       +10  HTTPS
 
 --------------------------------------------------
@@ -10882,35 +10883,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Oplot TV (1080p) [Geo-blocked]
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 65
-  Dominio    : 31.131.141.195:8000
-  URL        : http://31.131.141.195:8000/play/a006/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      -10  Canal geo-blocked
-       +5  HTTP
-
-Perdedor
-  Puntuación : 65
-  Dominio    : 31.131.139.253:9002
-  URL        : http://31.131.139.253:9002/oplot_hd/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      -10  Canal geo-blocked
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: OTV (Croatia) (720p) [Not 24/7]
 Motivo: Mayor puntuación
 
@@ -12504,14 +12476,15 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 50
+  Puntuación : 65
   Dominio    : flash2.xdevel.com
-  URL        : https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
+  URL        : http://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+      +20  Calidad 720p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -12736,8 +12709,8 @@ Motivo: Primer canal
 
 Ganador
   Puntuación : 75
-  Dominio    : live-gtrk.smotrim.ru
-  URL        : http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14152,32 +14125,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Telefuturo (Paraguay) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 158.172.217.18:8000
-  URL        : http://158.172.217.18:8000/play/a0ns/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : hls.tvabierta.net
-  URL        : https://hls.tvabierta.net/hls/023.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Telemas (1080p)
 Motivo: Mayor puntuación
 
@@ -14259,10 +14206,21 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Telemicro HD (720p) [Geo-blocked]
+Canal: Telemicro (1080p)
 Motivo: Mayor puntuación
 
 Ganador
+  Puntuación : 80
+  Dominio    : live2.telemicro.com.do
+  URL        : https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
   Puntuación : 60
   Dominio    : cdn4.wind.do
   URL        : https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8
@@ -14272,16 +14230,6 @@ Ganador
       +10  Logo
       +20  Calidad 720p
       -10  Canal geo-blocked
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : live2.telemicro.com.do
-  URL        : https://live2.telemicro.com.do/live/55/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
       +10  HTTPS
 
 --------------------------------------------------
@@ -14677,58 +14625,6 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
       -10  Canal geo-blocked
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: TNT Sports (Argentina) SD (576p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : 181.78.79.131:8000
-  URL        : http://181.78.79.131:8000/play/a0mo
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  Calidad SD
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 45.184.109.10
-  URL        : http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: TNT Sports (Argentina) SD (576p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : 181.78.79.131:8000
-  URL        : http://181.78.79.131:8000/play/a0mo
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  Calidad SD
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 205.235.6.29:8000
-  URL        : http://205.235.6.29:8000/play/a0xa/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
        +5  HTTP
 
 --------------------------------------------------
@@ -16844,6 +16740,32 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: viju TV1000 action HD (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 50
+  Dominio    : fs.uplink.kz
+  URL        : https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
 
 --------------------------------------------------
 
