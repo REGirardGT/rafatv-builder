@@ -2,13 +2,13 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 651
+Total de decisiones: 647
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 492
-Primer canal         : 148
-Mayor resolución     : 10
+Mayor puntuación     : 487
+Primer canal         : 150
+Mayor resolución     : 9
 HTTPS                : 1
 
 ==================================================
@@ -1061,6 +1061,33 @@ Perdedor
   Puntuación : 65
   Dominio    : 170.83.16.50
   URL        : http://170.83.16.50/AXN/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: AXN (Portugal) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 188.115.15.121:8000
+  URL        : http://188.115.15.121:8000/play/a02z
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 65
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -2216,32 +2243,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Canal 9 (Switzerland) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : livehd.vedge.infomaniak.com
-  URL        : https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Canal 10 (El Salvador) (1080p)
 Motivo: Mayor puntuación
 
@@ -2418,15 +2419,15 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 40
-  Dominio    : live3-mediaset-it.akamaized.net
-  URL        : https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      -10  Canal geo-blocked
-      +10  HTTPS
+      +30  Calidad 1080p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -2628,13 +2629,14 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 40
+  Puntuación : 60
   Dominio    : turnerlive.warnermediacdn.com
-  URL        : https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
+  URL        : https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +20  Calidad 720p
       -10  Canal geo-blocked
       +10  HTTPS
 
@@ -4212,20 +4214,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Discovery Channel (Denmark)
-Motivo: Mayor puntuación
+Canal: Discovery Channel (Bulgaria)
+Motivo: Primer canal
 
 Ganador
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
   Puntuación : 45
   Dominio    : 213.91.179.28:8000
   URL        : http://213.91.179.28:8000/play/a044
@@ -4234,21 +4226,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Discovery Channel (Denmark)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 Perdedor
   Puntuación : 45
@@ -4277,14 +4254,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
+  Puntuación : 45
+  Dominio    : 213.91.179.28:8000
+  URL        : http://213.91.179.28:8000/play/a044
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -4472,20 +4449,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Disney Channel (France)
-Motivo: Mayor puntuación
+Canal: Disney Channel (Belgium)
+Motivo: Primer canal
 
 Ganador
-  Puntuación : 50
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
   Puntuación : 45
   Dominio    : 93.92.17.139:9981
   URL        : http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
@@ -4494,21 +4461,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Disney Channel (France)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 Perdedor
   Puntuación : 45
@@ -4522,18 +4474,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Disney Channel (France)
-Motivo: Mayor puntuación
+Canal: Disney Channel (Belgium)
+Motivo: Primer canal
 
 Ganador
-  Puntuación : 50
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
+  Puntuación : 45
+  Dominio    : 93.92.17.139:9981
+  URL        : http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+       +5  HTTP
 
 Perdedor
   Puntuación : 45
@@ -4562,14 +4514,14 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 50
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
+  Puntuación : 45
+  Dominio    : 93.92.17.139:9981
+  URL        : http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -5263,32 +5215,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: ESPN Premium HD (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 158.172.155.130:8000
-  URL        : http://158.172.155.130:8000/play/a0ao/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 45.134.141.161:2200
-  URL        : http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: ETV (Guadeloupe) (1080p)
 Motivo: Mayor puntuación
 
@@ -5499,31 +5425,6 @@ Perdedor
       +10  Logo
       +15  Calidad HD
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: Eurosport (Norway)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 103.253.74.210:7070
-  URL        : http://103.253.74.210:7070/stream/122/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -7449,32 +7350,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Investigation Discovery (Brazil) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : streaming.sattvgo.com.br
-  URL        : https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 65
   Dominio    : 212.5.144.156:8080
   URL        : http://212.5.144.156:8080/id/index.m3u8
@@ -7485,32 +7360,6 @@ Perdedor
       +30  Calidad 1080p
       -10  Canal geo-blocked
        +5  HTTP
-
---------------------------------------------------
-
-Canal: ION TV (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : wurlewscripps.global.transmit.live
-  URL        : https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : ap02.iqplay.tv:8082
-  URL        : https://ap02.iqplay.tv:8082/iqb8002/i09/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -7567,10 +7416,21 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Italia 1 HD (720p)
+Canal: Italia 1 (1080p)
 Motivo: Mayor puntuación
 
 Ganador
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
   Puntuación : 70
   Dominio    : n-5-1.eu.cdn-redge.media
   URL        : https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
@@ -7579,17 +7439,6 @@ Ganador
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 40
-  Dominio    : live3-mediaset-it.akamaized.net
-  URL        : https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      -10  Canal geo-blocked
       +10  HTTPS
 
 --------------------------------------------------
@@ -7752,18 +7601,46 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Kanal 5 (Denmark)
-Motivo: Primer canal
+Canal: K2 (Italy) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 70
+  Dominio    : cdn15.live-tv.cloud
+  URL        : https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Kanal 5 (Sweden) (720p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 65
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
 
 Perdedor
   Puntuación : 50
@@ -8872,32 +8749,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 50
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F8342374230cdd9e7b7646
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: MTV (France) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : r.eu.cdn-redge.media
-  URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 45
   Dominio    : 46.149.222.219:18002
   URL        : http://46.149.222.219:18002/mtvpolskahd
@@ -9568,6 +9419,33 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: National Geographic Wild (Romania) HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : rundle.tv
+  URL        : https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 75
+  Dominio    : 23.237.104.106:8080
+  URL        : http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
 Canal: Neo TV (Peru) (720p)
 Motivo: Mayor puntuación
 
@@ -10088,67 +9966,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nickelodeon (Poland) (1080p)
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 80
-  Dominio    : vavoorender-vuzs.onrender.com
-  URL        : https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Nickelodeon (Poland) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 80
-  Dominio    : vavoorender-vuzs.onrender.com
-  URL        : https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : vavoorender-vuzs.onrender.com
-  URL        : https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Nickelodeon (Poland) (1080p)
+Canal: Nickelodeon (Netherlands) HD (1080i)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : vavoorender-vuzs.onrender.com
-  URL        : https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b
+  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
+  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10168,13 +9992,40 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nickelodeon (Poland) (1080p)
+Canal: Nickelodeon (Netherlands) HD (1080i)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : vavoorender-vuzs.onrender.com
-  URL        : https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b
+  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
+  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 65
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Nickelodeon (Netherlands) HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
+  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10989,13 +10840,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Paramount Network (United States) (1080p)
+Canal: Paramount Network (Poland) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : 23.237.104.106:8080
-  URL        : http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -11011,6 +10862,33 @@ Perdedor
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Paramount Network (Poland) (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 75
+  Dominio    : 23.237.104.106:8080
+  URL        : http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 --------------------------------------------------
@@ -12089,6 +11967,33 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Rai Movie (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 75
+  Dominio    : team-tv.co:81
+  URL        : http://team-tv.co:81/raimovie/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
 Canal: Rai News 24 HD (1080p)
 Motivo: Mayor puntuación
 
@@ -12104,15 +12009,15 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 70
-  Dominio    : rainews1-live.akamaized.net
-  URL        : https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
+      +30  Calidad 1080p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -13075,57 +12980,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Sky Sport F1 (Italy)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 94.130.48.67:8042
-  URL        : http://94.130.48.67:8042/stream/51/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Sky Sports News (Ireland) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 65
-  Dominio    : 92.118.39.47:8081
-  URL        : http://92.118.39.47:8081/skyarena/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : cdn.stmify.com
-  URL        : https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Sol TV (Guatemala) (720p)
 Motivo: Mayor puntuación
 
@@ -13624,19 +13478,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Star Channel (Colombia) (1080p)
+Canal: STAR Channel (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : 190.61.47.54:8000
-  URL        : http://190.61.47.54:8000/play/a035/index.m3u8
+  Puntuación : 70
+  Dominio    : live-fi.tvkaista.net
+  URL        : https://live-fi.tvkaista.net/star-channel/live.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
+      +20  Calidad 720p
+      +10  HTTPS
 
 Perdedor
   Puntuación : 65
@@ -13651,13 +13505,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Star Channel (Colombia) (1080p)
+Canal: Star Channel (Greece) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : 190.61.47.54:8000
-  URL        : http://190.61.47.54:8000/play/a035/index.m3u8
+  Dominio    : livestar.siliconweb.com
+  URL        : http://livestar.siliconweb.com/starvod/star4/star4.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -13678,40 +13532,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Star Channel (Colombia) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : 190.61.47.54:8000
-  URL        : http://190.61.47.54:8000/play/a035/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : livestar.siliconweb.com
-  URL        : http://livestar.siliconweb.com/starvod/star4/star4.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Star Channel (Colombia) (1080p)
+Canal: Star Channel (Greece) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : 190.61.47.54:8000
-  URL        : http://190.61.47.54:8000/play/a035/index.m3u8
+  Dominio    : livestar.siliconweb.com
+  URL        : http://livestar.siliconweb.com/starvod/star4/star4.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14021,6 +13848,62 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: SVT1 HD (1080p) [Geo-blocked]
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 70
+  Dominio    : svt-live-channel.akamaized.net
+  URL        : https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      -10  Canal geo-blocked
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 65
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: SVT2 HD (1080p) [Geo-blocked]
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 70
+  Dominio    : svt-live-channel.akamaized.net
+  URL        : https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      -10  Canal geo-blocked
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 65
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
+
+--------------------------------------------------
+
 Canal: SYFY (720p)
 Motivo: Mayor puntuación
 
@@ -14044,6 +13927,34 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: TCM (Spain) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : edge01.cdn.omxx.net
+  URL        : http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 60
+  Dominio    : turnerlive.warnermediacdn.com
+  URL        : https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      -10  Canal geo-blocked
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -14117,6 +14028,32 @@ Perdedor
   Puntuación : 50
   Dominio    : streamtv.intervenhosting.net:3531
   URL        : https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Telefuturo (Paraguay) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 158.172.217.18:8000
+  URL        : http://158.172.217.18:8000/play/a0ns/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 50
+  Dominio    : canalesdominicanos.live
+  URL        : https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -15154,32 +15091,6 @@ Perdedor
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
-
---------------------------------------------------
-
-Canal: TV3 (Algeria) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 50
-  Dominio    : bygeremixd.alwaysdata.net
-  URL        : https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
 
 --------------------------------------------------
 
