@@ -2,12 +2,12 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 653
+Total de decisiones: 650
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 489
-Primer canal         : 155
+Mayor puntuación     : 490
+Primer canal         : 151
 Mayor resolución     : 8
 HTTPS                : 1
 
@@ -2648,8 +2648,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -4188,23 +4188,24 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Discovery Channel (Bulgaria)
-Motivo: Primer canal
+Canal: Discovery Channel (France) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : 213.91.179.28:8000
-  URL        : http://213.91.179.28:8000/play/a044
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
   Puntuación : 45
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+  Dominio    : 213.91.179.28:8000
+  URL        : http://213.91.179.28:8000/play/a044
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -4213,17 +4214,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Discovery Channel (Bulgaria)
-Motivo: Primer canal
+Canal: Discovery Channel (France) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : 213.91.179.28:8000
-  URL        : http://213.91.179.28:8000/play/a044
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
@@ -4253,13 +4255,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 45
-  Dominio    : 213.91.179.28:8000
-  URL        : http://213.91.179.28:8000/play/a044
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 --------------------------------------------------
@@ -4333,32 +4336,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 45
-  Dominio    : 46.149.222.219:18002
-  URL        : http://46.149.222.219:18002/discoverychannel
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Discovery Channel (Italy) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : streaming.aurora.enhanced.live
-  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 65
   Dominio    : 85.237.89.70:9590
   URL        : http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
@@ -4398,13 +4375,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Discovery Science (United States) (1080p)
-Motivo: Mayor puntuación
+Canal: Discovery Science (India) (1080p)
+Motivo: Primer canal
 
 Ganador
   Puntuación : 75
-  Dominio    : 23.237.104.106:8080
-  URL        : http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -4413,13 +4390,14 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 45
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+  Puntuación : 75
+  Dominio    : 23.237.104.106:8080
+  URL        : http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 --------------------------------------------------
@@ -4631,7 +4609,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: Disney Channel (Poland) HD (1080p)
-Motivo: Primer canal
+Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
@@ -4645,14 +4623,14 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 75
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+  Puntuación : 65
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
+      +20  Calidad 720p
        +5  HTTP
 
 --------------------------------------------------
@@ -4762,10 +4740,21 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Disney Junior (Romania) (576i)
+Canal: Disney Junior (United States) (720p)
 Motivo: Mayor puntuación
 
 Ganador
+  Puntuación : 65
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
+
+Perdedor
   Puntuación : 50
   Dominio    : rundle.tv
   URL        : https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
@@ -4775,17 +4764,6 @@ Ganador
       +10  Logo
       +10  HTTPS
 
-Perdedor
-  Puntuación : 35
-  Dominio    : 212.5.144.156
-  URL        : http://212.5.144.156/disneyjr/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      -10  Canal geo-blocked
-       +5  HTTP
-
 --------------------------------------------------
 
 Canal: Disney XD (United States) (720p)
@@ -4793,8 +4771,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 65
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -5113,8 +5091,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -8426,17 +8404,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: MCM Top (France) (576p)
-Motivo: Primer canal
+Canal: MCM Top (France) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
@@ -8808,32 +8787,6 @@ Perdedor
   Puntuación : 45
   Dominio    : 103.255.250.188:5002
   URL        : http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: MTV (France) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : r.eu.cdn-redge.media
-  URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 46.149.222.219:18002
-  URL        : http://46.149.222.219:18002/mtvpolskahd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10189,33 +10142,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nickelodeon (Netherlands) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 75
-  Dominio    : 23.237.104.27:8080
-  URL        : http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Nicktoons (Czech Republic)
 Motivo: Mayor puntuación
 
@@ -10856,8 +10782,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14089,8 +14015,8 @@ Ganador
 
 Perdedor
   Puntuación : 65
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14498,17 +14424,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TiJi (France)
-Motivo: Primer canal
+Canal: TiJi (France) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
@@ -15278,8 +15205,8 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : edge01.cdn.omxx.net
-  URL        : http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -15344,19 +15271,20 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TV4 (Poland) (1080p)
+Canal: TV4 (Poland) (1080p) [Geo-blocked]
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : 46.149.222.219:18002
-  URL        : http://46.149.222.219:18002/tv4hd
+  Puntuación : 70
+  Dominio    : cdn-s-playnow-live.pluscdn.pl
+  URL        : https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      -10  Canal geo-blocked
+      +10  HTTPS
 
 Perdedor
   Puntuación : 45
@@ -15370,19 +15298,20 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TV4 (Poland) (1080p)
+Canal: TV4 (Poland) (1080p) [Geo-blocked]
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : 46.149.222.219:18002
-  URL        : http://46.149.222.219:18002/tv4hd
+  Puntuación : 70
+  Dominio    : cdn-s-playnow-live.pluscdn.pl
+  URL        : https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      -10  Canal geo-blocked
+      +10  HTTPS
 
 Perdedor
   Puntuación : 65
@@ -15397,19 +15326,20 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TV4 (Poland) (1080p)
+Canal: TV4 (Poland) (1080p) [Geo-blocked]
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 75
-  Dominio    : 46.149.222.219:18002
-  URL        : http://46.149.222.219:18002/tv4hd
+  Puntuación : 70
+  Dominio    : cdn-s-playnow-live.pluscdn.pl
+  URL        : https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      -10  Canal geo-blocked
+      +10  HTTPS
 
 Perdedor
   Puntuación : 50
