@@ -7,8 +7,8 @@ Total de decisiones: 625
 Resumen de decisiones
 --------------------------------------------------
 Mayor puntuación     : 462
-Primer canal         : 155
-Mayor resolución     : 7
+Primer canal         : 156
+Mayor resolución     : 6
 HTTPS                : 1
 
 ==================================================
@@ -3998,6 +3998,59 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Discovery Channel (France) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 45.251.32.131:8096
+  URL        : http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Discovery Channel (France) (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 75
+  Dominio    : 45.251.32.131:8096
+  URL        : http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
 Canal: Discovery Channel (Italy) (1080p)
 Motivo: Mayor puntuación
 
@@ -4866,32 +4919,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Ecclesia TV (Greece) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : liveopen.siliconweb.com
-  URL        : https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : video1.getstreamhosting.com:1936
-  URL        : https://video1.getstreamhosting.com:1936/8294/8294/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
       +10  HTTPS
 
 --------------------------------------------------
@@ -6615,34 +6642,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: HRT 1 HD (1080p) [Geo-blocked]
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 70
-  Dominio    : bpcdnmanprod.nexttv.ht.hr
-  URL        : https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT1/default/index.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      -10  Canal geo-blocked
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 70
-  Dominio    : webtvstream.bhtelecom.ba
-  URL        : https://webtvstream.bhtelecom.ba/hrt1.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: HRT 2 HD (1080p) [Geo-blocked]
 Motivo: Mayor resolución
 
@@ -7886,6 +7885,33 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Mega (Chile) (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 75
+  Dominio    : tr.live.clarovtrcdn.vtrplay.com
+  URL        : http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -9811,6 +9837,33 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Nova (Serbia) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : best-str.umn.cdn.united.cloud
+  URL        : https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
 Canal: NTN (Ukraine) (1080i)
 Motivo: Mayor puntuación
 
@@ -10502,33 +10555,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Plus TV (Ecuador) (720p) [Not 24/7]
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 70
-  Dominio    : plustv.streamseguro.com:5443
-  URL        : https://plustv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 70
-  Dominio    : vcp4.myplaytv.com:1936
-  URL        : https://vcp4.myplaytv.com:1936/plustv/plustv/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -15039,32 +15065,6 @@ Perdedor
   Puntuación : 50
   Dominio    : streamer03.xploretv.si
   URL        : https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO1HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: TV SLO 2 HD
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 65
-  Dominio    : dash2.antik.sk
-  URL        : https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : streamer03.xploretv.si
-  URL        : https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO2HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
