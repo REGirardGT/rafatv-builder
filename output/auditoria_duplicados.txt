@@ -2,18 +2,18 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 636
+Total de decisiones: 639
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 472
-Primer canal         : 157
+Mayor puntuación     : 476
+Primer canal         : 156
 Mayor resolución     : 5
 HTTPS                : 2
 
 ==================================================
 
-Canal: 2M Monde HD
+Canal: 2M Monde HD (540p)
 Motivo: Mayor puntuación
 
 Ganador
@@ -900,8 +900,8 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : 190.93.224.42
-  URL        : http://190.93.224.42/ATV/index.m3u8
+  Dominio    : 38.250.174.39:8199
+  URL        : http://38.250.174.39:8199/play/a03x/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -1160,7 +1160,7 @@ Ganador
 Perdedor
   Puntuación : 80
   Dominio    : mcncdndigital.com
-  URL        : https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
+  URL        : https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -3136,33 +3136,6 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 70
-  Dominio    : edge1.1internet.tv
-  URL        : https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Channel One (Russia) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 31.148.48.15
-  URL        : http://31.148.48.15/Pervii_kanal_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
   Puntuación : 50
   Dominio    : pemirateshls.persiana.live
   URL        : https://pemirateshls.persiana.live/hls/stream.m3u8
@@ -3383,6 +3356,31 @@ Perdedor
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Club TV (Chile) (720p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 70
+  Dominio    : tv.arkeo.cl:1936
+  URL        : https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 40
+  Dominio    : 5a1178b42cc03.streamlock.net
+  URL        : https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
       +10  HTTPS
 
 --------------------------------------------------
@@ -4583,7 +4581,7 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Disney Junior (Bulgaria)
+Canal: Disney Junior (Bulgaria) (576p)
 Motivo: Primer canal
 
 Ganador
@@ -4608,7 +4606,7 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Disney Junior (Bulgaria)
+Canal: Disney Junior (Bulgaria) (576p)
 Motivo: Primer canal
 
 Ganador
@@ -6055,8 +6053,8 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : 190.93.224.42
-  URL        : http://190.93.224.42/GLOBAL/index.m3u8
+  Dominio    : 38.250.174.39:8199
+  URL        : http://38.250.174.39:8199/play/a03z/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -7472,8 +7470,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : stream.intchoson.com
-  URL        : https://stream.intchoson.com/kctv/index.m3u8
+  Dominio    : live.koryocdn.org
+  URL        : https://live.koryocdn.org/kctv/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -7891,24 +7889,24 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: M6 SD (1080p)
-Motivo: Mayor puntuación
+Canal: M6 HD (1080p)
+Motivo: Primer canal
 
 Ganador
-  Puntuación : 80
-  Dominio    : n-5-2.eu.cdn-redge.media
-  URL        : https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+  Puntuación : 75
+  Dominio    : 99.27.51.147:8080
+  URL        : http://99.27.51.147:8080/M6/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-      +10  HTTPS
+       +5  HTTP
 
 Perdedor
   Puntuación : 75
-  Dominio    : 99.27.51.147:8080
-  URL        : http://99.27.51.147:8080/M6/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -8081,8 +8079,8 @@ Motivo: Primer canal
 
 Ganador
   Puntuación : 75
-  Dominio    : tr.live.clarovtrcdn.vtrplay.com
-  URL        : http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a1h4/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -8108,8 +8106,8 @@ Motivo: Primer canal
 
 Ganador
   Puntuación : 75
-  Dominio    : tr.live.clarovtrcdn.vtrplay.com
-  URL        : http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a1h4/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10183,6 +10181,32 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: ntv (720p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 70
+  Dominio    : protokolldns.xyz
+  URL        : https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : 2-fss-1.streamhoster.com
+  URL        : https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
 Motivo: Mayor puntuación
 
@@ -11623,8 +11647,8 @@ Ganador
 
 Perdedor
   Puntuación : 75
-  Dominio    : team-tv.co:81
-  URL        : http://team-tv.co:81/rai1/index.m3u8
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -11638,15 +11662,15 @@ Canal: Rai 2 (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : d3k8wzt41aflvx.cloudfront.net
-  URL        : https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-      +10  HTTPS
+       +5  HTTP
 
 Perdedor
   Puntuación : 65
@@ -11825,15 +11849,15 @@ Canal: Real Time (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : streaming.aurora.enhanced.live
-  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-      +10  HTTPS
+       +5  HTTP
 
 Perdedor
   Puntuación : 65
@@ -12037,8 +12061,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : 190.181.61.93:8000
-  URL        : http://190.181.61.93:8000/play/a00n/index.m3u8
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a2sn/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -12064,8 +12088,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : 190.181.61.93:8000
-  URL        : http://190.181.61.93:8000/play/a00n/index.m3u8
+  Dominio    : 186.33.57.100:8000
+  URL        : http://186.33.57.100:8000/play/a2sn/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -13706,7 +13730,7 @@ Motivo: Mayor puntuación
 Ganador
   Puntuación : 80
   Dominio    : live2.telemicro.com.do
-  URL        : https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8
+  URL        : https://live2.telemicro.com.do/abr/live/ref-a-live-telecentrocast-1080p/playlist_dvr.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14050,7 +14074,7 @@ Motivo: Primer canal
 Ganador
   Puntuación : 75
   Dominio    : 186.33.57.100:8000
-  URL        : http://186.33.57.100:8000/play/a27r/index.m3u8
+  URL        : http://186.33.57.100:8000/play/a1az/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14189,8 +14213,8 @@ Ganador
 
 Perdedor
   Puntuación : 45
-  Dominio    : 91.235.165.117:8001
-  URL        : http://91.235.165.117:8001/play/a08f/index.m3u8
+  Dominio    : 45.251.32.131:8096
+  URL        : http://45.251.32.131:8096/TLC/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14199,13 +14223,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TLC (United States) (1080p)
+Canal: TLC (India) HD (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : edge02.cdn.omxx.net
-  URL        : http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
+  Dominio    : 45.251.32.131:8096
+  URL        : http://45.251.32.131:8096/TLC_HD/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -14222,6 +14246,59 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: TLC (India) HD (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 45.251.32.131:8096
+  URL        : http://45.251.32.131:8096/TLC_HD/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 91.235.165.117:8001
+  URL        : http://91.235.165.117:8001/play/a08f/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: TLC (India) HD (1080p)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 75
+  Dominio    : 45.251.32.131:8096
+  URL        : http://45.251.32.131:8096/TLC_HD/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -16155,14 +16232,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
+  Puntuación : 45
+  Dominio    : 85.122.151.4:2323
+  URL        : http://85.122.151.4:2323
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -16559,23 +16636,24 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Warner TV (Czech Republic)
-Motivo: Primer canal
+Canal: Warner TV (France) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : 88.212.15.50
-  URL        : http://88.212.15.50/live/warner_tv/index.m3u8
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
   Puntuación : 45
-  Dominio    : edge02.cdn.omxx.net
-  URL        : http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+  Dominio    : 88.212.15.50
+  URL        : http://88.212.15.50/live/warner_tv/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -16584,17 +16662,18 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Warner TV (Czech Republic)
-Motivo: Primer canal
+Canal: Warner TV (France) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : 88.212.15.50
-  URL        : http://88.212.15.50/live/warner_tv/index.m3u8
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
@@ -16609,27 +16688,29 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Warner TV (Czech Republic)
-Motivo: Primer canal
+Canal: Warner TV (France) (1080p)
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 45
-  Dominio    : 88.212.15.50
-  URL        : http://88.212.15.50/live/warner_tv/index.m3u8
+  Puntuación : 75
+  Dominio    : edge02.cdn.omxx.net
+  URL        : http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +30  Calidad 1080p
        +5  HTTP
 
 Perdedor
-  Puntuación : 45
+  Puntuación : 65
   Dominio    : edge02.cdn.omxx.net
   URL        : http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
+      +20  Calidad 720p
        +5  HTTP
 
 --------------------------------------------------
