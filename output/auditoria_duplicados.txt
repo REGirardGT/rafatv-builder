@@ -2,12 +2,12 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 617
+Total de decisiones: 621
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 454
-Primer canal         : 150
+Mayor puntuación     : 455
+Primer canal         : 153
 Mayor resolución     : 11
 HTTPS                : 2
 
@@ -2404,44 +2404,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Cartoon Network (Pakistan)
+Canal: Cartoon Network (Turkiye) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 50
-  Dominio    : vodzong.mjunoon.tv:8087
-  URL        : https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 176.65.153.40:6002
-  URL        : http://176.65.153.40:6002/play/a013/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: Cartoon Network (United Kingdom) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : 85.237.89.70:9590
-  URL        : http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+  Puntuación : 80
+  Dominio    : tv-m3u8.onrender.com
+  URL        : https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      +10  HTTPS
 
 Perdedor
   Puntuación : 50
@@ -2455,10 +2430,21 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Cartoon Network (United Kingdom) (1080p)
+Canal: Cartoon Network (Turkiye) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
+  Puntuación : 80
+  Dominio    : tv-m3u8.onrender.com
+  URL        : https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
   Puntuación : 75
   Dominio    : 85.237.89.70:9590
   URL        : http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
@@ -2468,6 +2454,22 @@ Ganador
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: Cartoon Network (Turkiye) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : tv-m3u8.onrender.com
+  URL        : https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
 
 Perdedor
   Puntuación : 60
@@ -4433,6 +4435,31 @@ Ganador
 
 Perdedor
   Puntuación : 45
+  Dominio    : bethoven.af-stream.com:8080
+  URL        : http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Disney Channel (Bulgaria) (576i)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 45
+  Dominio    : 87.120.179.187:8000
+  URL        : http://87.120.179.187:8000/play/a010
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
   Dominio    : 103.255.250.188:5002
   URL        : http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
   Detalle:
@@ -4601,6 +4628,31 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Disney Junior (Czech Republic)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 45
+  Dominio    : 88.212.15.50
+  URL        : http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
+  Dominio    : bethoven.af-stream.com:8080
+  URL        : http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
        +5  HTTP
 
 --------------------------------------------------
@@ -6401,6 +6453,33 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: HBO (Romania) HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : ranapkz.site
+  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 65
+  Dominio    : tvsen7.aynascope.net
+  URL        : http://tvsen7.aynascope.net/hbo/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -8535,32 +8614,6 @@ Ganador
 
 Perdedor
   Puntuación : 45
-  Dominio    : 103.255.250.188:5002
-  URL        : http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: MTV (France) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : r.eu.cdn-redge.media
-  URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
   Dominio    : 213.145.82.64
   URL        : http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
   Detalle:
@@ -9233,7 +9286,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: NHK World-Japan (1080p)
-Motivo: Primer canal
+Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
@@ -9247,25 +9300,50 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 80
-  Dominio    : freem3u.xyz
-  URL        : https://freem3u.xyz/api/live/play.m3u8?vid=106
+  Puntuación : 65
+  Dominio    : 170.83.16.50
+  URL        : http://170.83.16.50/NHK_WORLD/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
+      +20  Calidad 720p
+       +5  HTTP
 
 --------------------------------------------------
 
-Canal: Nick Jr. (Croatia) (576p)
+Canal: Nick Jr. (Bulgaria)
 Motivo: Primer canal
 
 Ganador
   Puntuación : 45
+  Dominio    : 212.70.131.37:8000
+  URL        : http://212.70.131.37:8000/play/a01t
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
   Dominio    : 5.175.174.49:1234
   URL        : http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Nick Jr. (Bulgaria)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 45
+  Dominio    : 212.70.131.37:8000
+  URL        : http://212.70.131.37:8000/play/a01t
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -9284,13 +9362,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nick Jr. (Croatia) (576p)
+Canal: Nick Jr. (Bulgaria)
 Motivo: Primer canal
 
 Ganador
   Puntuación : 45
-  Dominio    : 5.175.174.49:1234
-  URL        : http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
+  Dominio    : 212.70.131.37:8000
+  URL        : http://212.70.131.37:8000/play/a01t
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -9309,13 +9387,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nick Jr. (Croatia) (576p)
+Canal: Nick Jr. (Bulgaria)
 Motivo: Primer canal
 
 Ganador
   Puntuación : 45
-  Dominio    : 5.175.174.49:1234
-  URL        : http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
+  Dominio    : 212.70.131.37:8000
+  URL        : http://212.70.131.37:8000/play/a01t
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -9326,6 +9404,31 @@ Perdedor
   Puntuación : 45
   Dominio    : 88.212.7.14
   URL        : http://88.212.7.14/live/nick_junior_hun/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Nick Jr. (Bulgaria)
+Motivo: Primer canal
+
+Ganador
+  Puntuación : 45
+  Dominio    : 212.70.131.37:8000
+  URL        : http://212.70.131.37:8000/play/a01t
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
+  Dominio    : bethoven.af-stream.com:8080
+  URL        : http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -9350,8 +9453,8 @@ Ganador
 
 Perdedor
   Puntuación : 45
-  Dominio    : 5.175.174.49:1234
-  URL        : http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
+  Dominio    : 212.70.131.37:8000
+  URL        : http://212.70.131.37:8000/play/a01t
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -9611,8 +9714,8 @@ Ganador
 
 Perdedor
   Puntuación : 45
-  Dominio    : 185.227.34.104
-  URL        : http://185.227.34.104/stream/117/index.m3u8
+  Dominio    : bethoven.af-stream.com:8080
+  URL        : http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -9621,21 +9724,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nickelodeon (Netherlands) HD (1080i)
+Canal: Nickelodeon (France) (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 70
   Dominio    : r.eu.cdn-redge.media
   URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
@@ -9646,20 +9738,30 @@ Perdedor
       +20  Calidad 720p
       +10  HTTPS
 
---------------------------------------------------
-
-Canal: Nickelodeon (Netherlands) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
+Perdedor
+  Puntuación : 45
+  Dominio    : 185.227.34.104
+  URL        : http://185.227.34.104/stream/117/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: Nickelodeon (France) (720p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 70
+  Dominio    : r.eu.cdn-redge.media
+  URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
       +10  HTTPS
 
 Perdedor
@@ -9674,21 +9776,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Nickelodeon (Netherlands) HD (1080i)
+Canal: Nickelodeon (United Kingdom) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 75
   Dominio    : 85.237.89.70:9590
   URL        : http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
@@ -9699,21 +9790,32 @@ Perdedor
       +30  Calidad 1080p
        +5  HTTP
 
+Perdedor
+  Puntuación : 70
+  Dominio    : r.eu.cdn-redge.media
+  URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
+
 --------------------------------------------------
 
-Canal: Nickelodeon (Netherlands) HD (1080i)
-Motivo: Mayor puntuación
+Canal: Nickelodeon (United Kingdom) (1080p)
+Motivo: Primer canal
 
 Ganador
-  Puntuación : 80
-  Dominio    : vuvuu-geil-m3u8.yaskar661.workers.dev
-  URL        : https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
+  Puntuación : 75
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-      +10  HTTPS
+       +5  HTTP
 
 Perdedor
   Puntuación : 75
@@ -10095,13 +10197,39 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
+Canal: ntv (720p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 70
+  Dominio    : protokolldns.xyz
+  URL        : https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : sunplay-cdn.bitratelabs.com
+  URL        : https://sunplay-cdn.bitratelabs.com/live/local-channel/ntv-e3d4300b49c8c901e9339174215d7580/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: NTV (Mongolia) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : strhlslb01.streamakaci.tv
-  URL        : https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
+  Dominio    : cdn4.skygo.mn
+  URL        : https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10122,66 +10250,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
+Canal: NTV (Mongolia) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : strhlslb01.streamakaci.tv
-  URL        : https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : sunplay-cdn.bitratelabs.com
-  URL        : https://sunplay-cdn.bitratelabs.com/live/local-channel/ntv-e3d4300b49c8c901e9339174215d7580/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 80
-  Dominio    : strhlslb01.streamakaci.tv
-  URL        : https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 80
   Dominio    : cdn4.skygo.mn
   URL        : https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : strhlslb01.streamakaci.tv
-  URL        : https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10201,13 +10276,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
+Canal: NTV (Mongolia) (1080p)
 Motivo: Primer canal
 
 Ganador
   Puntuación : 80
-  Dominio    : strhlslb01.streamakaci.tv
-  URL        : https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
+  Dominio    : cdn4.skygo.mn
+  URL        : https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10228,13 +10303,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: NTV (Ivory Coast) (1080p) [Not 24/7]
+Canal: NTV (Mongolia) (1080p)
 Motivo: Primer canal
 
 Ganador
   Puntuación : 80
-  Dominio    : strhlslb01.streamakaci.tv
-  URL        : https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
+  Dominio    : cdn4.skygo.mn
+  URL        : https://cdn4.skygo.mn/live/disk1/NTVHD/DASH-FTA/NTVHD.mpd
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -10600,6 +10675,32 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: PBO (Peru) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 190.93.224.42
+  URL        : http://190.93.224.42/PBO/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 136.239.173.10:6610
+  URL        : http://136.239.173.10:6610/001/2/ch00000090990000001078/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9SZLE5HgafIcQ2VcLQB9EytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001137&contentid=ch00000000000000001137&videoid=ch00000090990000001078&recommendtype=0&userid=1302493816250&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=52Y01DLD7HXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -13513,6 +13614,31 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Tezaur TV (Moldova) (576i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 50
+  Dominio    : tezaurtv.md
+  URL        : https://tezaurtv.md/stream/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 91.235.165.117:8001
+  URL        : http://91.235.165.117:8001/play/a091/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
 Canal: TG4 (1080p)
 Motivo: Mayor puntuación
 
@@ -14932,15 +15058,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 40
-  Dominio    : rtvelivestream-rtveplayplus.rtve.es
-  URL        : https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8
+  Puntuación : 45
+  Dominio    : 136.158.97.2:6610
+  URL        : http://136.158.97.2:6610/001/2/ch00000090990000001112/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq0ljLQuLaqTKdgvofK6hc4ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001275&contentid=ch00000000000000001275&videoid=ch00000090990000001112&recommendtype=0&userid=1405270067404&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=O5OYCFP87ZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      -10  Canal geo-blocked
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -15023,19 +15148,20 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: TVM (Malta) (720p)
+Canal: TVM (Malta) (720p) [Geo-blocked]
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 70
-  Dominio    : dist11.tvmi.mt
-  URL        : https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8
+  Puntuación : 55
+  Dominio    : stream.smashmalta.com:25461
+  URL        : http://stream.smashmalta.com:25461/smash/public/19
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-      +10  HTTPS
+      -10  Canal geo-blocked
+       +5  HTTP
 
 Perdedor
   Puntuación : 45
@@ -15973,32 +16099,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: VTV3 HD (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : dethich.pw
-  URL        : https://dethich.pw/vtv3/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 125hvt.ddns.net:21585
-  URL        : http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
        +5  HTTP
 
 --------------------------------------------------
