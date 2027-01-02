@@ -2,13 +2,13 @@
 Auditoría de duplicados
 ==================================================
 
-Total de decisiones: 621
+Total de decisiones: 601
 
 Resumen de decisiones
 --------------------------------------------------
-Mayor puntuación     : 455
-Primer canal         : 153
-Mayor resolución     : 11
+Mayor puntuación     : 444
+Primer canal         : 150
+Mayor resolución     : 5
 HTTPS                : 2
 
 ==================================================
@@ -724,34 +724,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: ARD-alpha (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : mcdn.br.de
-  URL        : https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 55
-  Dominio    : mcdn.br.de
-  URL        : https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-      -10  Canal geo-blocked
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: arte (France) (1080p)
 Motivo: Mayor puntuación
 
@@ -1114,32 +1086,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: BBC Earth Romania HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
       +10  HTTPS
 
 --------------------------------------------------
@@ -2472,16 +2418,14 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 60
-  Dominio    : turnerlive.warnermediacdn.com
-  URL        : https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
+  Puntuación : 45
+  Dominio    : tvsen7.aynascope.net
+  URL        : http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +20  Calidad 720p
-      -10  Canal geo-blocked
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -3301,7 +3245,7 @@ Ganador
 Perdedor
   Puntuación : 50
   Dominio    : live.creacast.com
-  URL        : https://live.creacast.com/cna/stream/playlist.m3u8
+  URL        : https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -3897,111 +3841,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Digi 24 HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 70
-  Dominio    : edge-ar.rcs-rds.ro
-  URL        : https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Digi Sport 1 HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Digi Sport 2 HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Digi Sport 3 HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
 Canal: Discovery Channel (Bulgaria)
 Motivo: Primer canal
 
@@ -4184,33 +4023,6 @@ Perdedor
 --------------------------------------------------
 
 Canal: Discovery Channel (Italy) (1080p)
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 80
-  Dominio    : streaming.aurora.enhanced.live
-  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Discovery Channel (Italy) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
@@ -4234,6 +4046,32 @@ Perdedor
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
+
+--------------------------------------------------
+
+Canal: Discovery Channel (Italy) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : streaming.aurora.enhanced.live
+  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 50
+  Dominio    : one.st23.lol
+  URL        : https://one.st23.lol/hls/discovery/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -4564,16 +4402,15 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 55
-  Dominio    : 212.5.144.156:8080
-  URL        : http://212.5.144.156:8080/disney/index.m3u8
+  Puntuación : 70
+  Dominio    : sxcce.dpdns.org
+  URL        : https://sxcce.dpdns.org/live/31962.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-      -10  Canal geo-blocked
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -4756,33 +4593,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Diva (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 55
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  Calidad SD
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -5108,40 +4918,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: ESPN (Brazil) (1080p)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 75
-  Dominio    : 181.78.197.59:8000
-  URL        : http://181.78.197.59:8000/play/a07z/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 75
-  Dominio    : 23.237.104.27:8080
-  URL        : http://23.237.104.27:8080/USA_ESPN1/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
-Canal: ESPN (Brazil) (1080p)
+Canal: ESPN (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
-  Dominio    : 181.78.197.59:8000
-  URL        : http://181.78.197.59:8000/play/a07z/index.m3u8
+  Dominio    : 23.237.104.27:8080
+  URL        : http://23.237.104.27:8080/USA_ESPN1/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -5535,29 +5318,29 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Film Now HD (1080i)
+Canal: Film4 (United Kingdom) HD (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125
+  Puntuación : 65
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
+      +20  Calidad 720p
+       +5  HTTP
 
 Perdedor
-  Puntuación : 50
-  Dominio    : rundle.tv
-  URL        : https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
+  Puntuación : 45
+  Dominio    : 88.212.7.14
+  URL        : http://88.212.7.14/live/film4_hun/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -5686,6 +5469,32 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: Food Network (Italy) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : streaming.aurora.enhanced.live
+  URL        : https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -6272,33 +6081,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: HBO 2 (Romania) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 75
-  Dominio    : 185.227.34.179:8080
-  URL        : http://185.227.34.179:8080/hbo-2-hd/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: HBO 2 Latin America HD (1080p)
 Motivo: Mayor puntuación
 
@@ -6378,33 +6160,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: HBO 3 (Romania) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 75
-  Dominio    : 185.227.34.179:8080
-  URL        : http://185.227.34.179:8080/hbo-3-hd/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: HBO (Romania) (576i)
 Motivo: Mayor puntuación
 
@@ -6430,19 +6185,19 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: HBO (Romania) HD (1080i)
+Canal: HBO (United States) (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
+  Puntuación : 65
+  Dominio    : tvsen7.aynascope.net
+  URL        : http://tvsen7.aynascope.net/hbo/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
+      +20  Calidad 720p
+       +5  HTTP
 
 Perdedor
   Puntuación : 50
@@ -6453,33 +6208,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: HBO (Romania) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 65
-  Dominio    : tvsen7.aynascope.net
-  URL        : http://tvsen7.aynascope.net/hbo/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -6671,8 +6399,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 65
-  Dominio    : 45.177.114.114
-  URL        : http://45.177.114.114/HISTORY/index.m3u8
+  Dominio    : 170.83.16.50
+  URL        : http://170.83.16.50/HISTORY/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -6697,8 +6425,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 65
-  Dominio    : 45.177.114.114
-  URL        : http://45.177.114.114/HISTORY/index.m3u8
+  Dominio    : 170.83.16.50
+  URL        : http://170.83.16.50/HISTORY/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -6723,8 +6451,8 @@ Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 65
-  Dominio    : 45.177.114.114
-  URL        : http://45.177.114.114/HISTORY/index.m3u8
+  Dominio    : 170.83.16.50
+  URL        : http://170.83.16.50/HISTORY/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -6760,8 +6488,8 @@ Ganador
 
 Perdedor
   Puntuación : 65
-  Dominio    : 45.177.114.114
-  URL        : http://45.177.114.114/HISTORY/index.m3u8
+  Dominio    : 170.83.16.50
+  URL        : http://170.83.16.50/HISTORY/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -6797,13 +6525,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: History (Romania) HD (1080i)
+Canal: History (Slovenia) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167
+  Dominio    : streamer12.xploretv.si
+  URL        : https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -6820,33 +6548,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: History (Slovenia) (1080p)
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 80
-  Dominio    : streamer12.xploretv.si
-  URL        : https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
       +10  HTTPS
 
 --------------------------------------------------
@@ -7332,31 +7033,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: JimJam (Romania) (576i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 50
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 88.212.7.14
-  URL        : http://88.212.7.14/live/jim_jam_hun/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Judge Judy (Germany)
 Motivo: Primer canal
 
@@ -7489,40 +7165,13 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Kanal D2 (1080i)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 80
-  Dominio    : stream2.kanald.ro
-  URL        : https://stream2.kanald.ro/iphone/knd2-live.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Kanal D (Romania) HD (1080i)
+Canal: Kanal D (Turkiye) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006
+  Dominio    : demiroren.daioncdn.net
+  URL        : https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -7538,33 +7187,6 @@ Perdedor
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Kanal D (Turkiye) (1080p)
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 80
-  Dominio    : demiroren.daioncdn.net
-  URL        : https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
       +10  HTTPS
 
 --------------------------------------------------
@@ -8046,33 +7668,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: M1 (Ukraine) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 75
-  Dominio    : dtv.vol.net.ua
-  URL        : http://dtv.vol.net.ua/M1-HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
-
-Perdedor
-  Puntuación : 60
-  Dominio    : 88.212.7.14
-  URL        : http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: M6 SD (1080p)
 Motivo: Mayor puntuación
 
@@ -8118,33 +7713,6 @@ Perdedor
   Puntuación : 70
   Dominio    : tv.broadcasting.ro
   URL        : https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Magic TV (Romania) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 70
-  Dominio    : bss1.neterra.tv
-  URL        : https://bss1.neterra.tv/magictv/magictv.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -8285,7 +7853,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: Mega (Chile) (1080p)
-Motivo: Primer canal
+Motivo: Mayor puntuación
 
 Ganador
   Puntuación : 75
@@ -8299,15 +7867,15 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 75
-  Dominio    : dtv.vol.net.ua
-  URL        : http://dtv.vol.net.ua/MEGA_HD/index.m3u8
+  Puntuación : 70
+  Dominio    : cdn15.live-tv.cloud
+  URL        : https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
-       +5  HTTP
+      +20  Calidad 720p
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -8520,6 +8088,33 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: More4 HD (576p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 60
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +15  Calidad HD
+       +5  HTTP
+
+Perdedor
+  Puntuación : 40
+  Dominio    : olsp.live.dash.c4assets.com
+  URL        : https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      -10  Canal geo-blocked
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: MTV (France) (720p)
 Motivo: Mayor puntuación
 
@@ -8564,32 +8159,6 @@ Perdedor
   Puntuación : 50
   Dominio    : da86m1sqpm3o0.cloudfront.net
   URL        : https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: MTV (France) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : r.eu.cdn-redge.media
-  URL        : https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 50
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -8675,6 +8244,33 @@ Perdedor
       +10  Logo
       +20  Calidad 720p
       +10  HTTPS
+
+--------------------------------------------------
+
+Canal: MTV Live (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 23.237.104.106:8080
+  URL        : http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 65
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
 
 --------------------------------------------------
 
@@ -8970,21 +8566,10 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: National Geographic (Romania) HD (1080i)
+Canal: National Geographic (Croatia) (1080p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 75
   Dominio    : 176.61.157.250
   URL        : http://176.61.157.250/NationalGeographic/index.m3u8
@@ -8995,48 +8580,31 @@ Perdedor
       +30  Calidad 1080p
        +5  HTTP
 
---------------------------------------------------
-
-Canal: National Geographic (Romania) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
+Perdedor
+  Puntuación : 50
+  Dominio    : one.st23.lol
+  URL        : https://one.st23.lol/hls/natgeo/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +30  Calidad 1080p
       +10  HTTPS
 
-Perdedor
+--------------------------------------------------
+
+Canal: National Geographic (Croatia) (1080p)
+Motivo: Primer canal
+
+Ganador
   Puntuación : 75
-  Dominio    : dtv.vol.net.ua
-  URL        : http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
+  Dominio    : 176.61.157.250
+  URL        : http://176.61.157.250/NationalGeographic/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
-
---------------------------------------------------
-
-Canal: National Geographic (Romania) HD (1080i)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
 
 Perdedor
   Puntuación : 75
@@ -9194,14 +8762,67 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 75
-  Dominio    : dtv.vol.net.ua
-  URL        : http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
+  Puntuación : 50
+  Dominio    : one.st23.lol
+  URL        : https://one.st23.lol/hls/natgeowild/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +10  HTTPS
+
+--------------------------------------------------
+
+Canal: National Geographic Wild (Romania) HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : rundle.tv
+  URL        : https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 65
+  Dominio    : 46.32.176.50
+  URL        : http://46.32.176.50/natgeowild/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
+       +5  HTTP
+
+--------------------------------------------------
+
+Canal: National Geographic Wild (Romania) HD (1080i)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : rundle.tv
+  URL        : https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 65
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +20  Calidad 720p
        +5  HTTP
 
 --------------------------------------------------
@@ -10452,34 +10073,6 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 55
-  Dominio    : mcdn-one.ard.de
-  URL        : https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-      -10  Canal geo-blocked
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: One (Israel) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : r.il.cdn-redge.media
-  URL        : https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
   Puntuación : 70
   Dominio    : 2-fss-1.streamhoster.com
   URL        : https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
@@ -10705,18 +10298,18 @@ Perdedor
 --------------------------------------------------
 
 Canal: Play TV (Brazil) (720p)
-Motivo: Primer canal
+Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 65
-  Dominio    : 45.177.114.115
-  URL        : http://45.177.114.115/PLAY_TV/index.m3u8
+  Puntuación : 70
+  Dominio    : isaocorp.cloudecast.com
+  URL        : https://isaocorp.cloudecast.com/playtv/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-       +5  HTTP
+      +10  HTTPS
 
 Perdedor
   Puntuación : 65
@@ -10735,15 +10328,15 @@ Canal: Play TV (Brazil) (720p)
 Motivo: Mayor puntuación
 
 Ganador
-  Puntuación : 65
-  Dominio    : 45.177.114.115
-  URL        : http://45.177.114.115/PLAY_TV/index.m3u8
+  Puntuación : 70
+  Dominio    : isaocorp.cloudecast.com
+  URL        : https://isaocorp.cloudecast.com/playtv/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +20  Calidad 720p
-       +5  HTTP
+      +10  HTTPS
 
 Perdedor
   Puntuación : 45
@@ -11061,6 +10654,32 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: Pop (United Kingdom) (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 80
+  Dominio    : amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv
+  URL        : https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      +10  HTTPS
+
+Perdedor
+  Puntuación : 45
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/POP/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+       +5  HTTP
+
+--------------------------------------------------
+
 Canal: Power TV (Turkiye) (1080p)
 Motivo: Mayor puntuación
 
@@ -11111,33 +10730,6 @@ Perdedor
       +10  Logo
       +30  Calidad 1080p
        +5  HTTP
-
---------------------------------------------------
-
-Canal: Prima TV (Italy) (720p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 70
-  Dominio    : 5db313b643fd8.streamlock.net
-  URL        : https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +20  Calidad 720p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 65
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +15  Calidad HD
-      +10  HTTPS
 
 --------------------------------------------------
 
@@ -11248,7 +10840,7 @@ Perdedor
 --------------------------------------------------
 
 Canal: Puls 2 (1080p)
-Motivo: Mayor puntuación
+Motivo: Primer canal
 
 Ganador
   Puntuación : 80
@@ -11262,15 +10854,15 @@ Ganador
       +10  HTTPS
 
 Perdedor
-  Puntuación : 75
-  Dominio    : 193.24.244.60:1001
-  URL        : http://193.24.244.60:1001/udp/239.254.4.122:6060
+  Puntuación : 80
+  Dominio    : edge06.cdn.emitel.pl
+  URL        : https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
       +30  Calidad 1080p
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -12184,6 +11776,34 @@ Perdedor
 
 --------------------------------------------------
 
+Canal: S4C HD (1080p)
+Motivo: Mayor puntuación
+
+Ganador
+  Puntuación : 75
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/S4C/index.m3u8
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+       +5  HTTP
+
+Perdedor
+  Puntuación : 70
+  Dominio    : v2.uk.live.s4c-cdn.co.uk
+  URL        : https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
+  Detalle:
+      +20  TVG-ID válido
+      +10  Grupo identificado
+      +10  Logo
+      +30  Calidad 1080p
+      -10  Canal geo-blocked
+      +10  HTTPS
+
+--------------------------------------------------
+
 Canal: Sabrina The Teenage Witch
 Motivo: Primer canal
 
@@ -12310,32 +11930,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: SEA TV (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : seatv.netlinkbroadcaster.com
-  URL        : https://seatv.netlinkbroadcaster.com/hls/test.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : dtv.vol.net.ua
-  URL        : http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
@@ -12598,8 +12192,8 @@ Ganador
 
 Perdedor
   Puntuación : 65
-  Dominio    : 45.177.114.115
-  URL        : http://45.177.114.115/SONY_MOVIES/index.m3u8
+  Dominio    : 170.83.16.50
+  URL        : http://170.83.16.50/SONY_MOVIES/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -13892,8 +13486,8 @@ Ganador
 
 Perdedor
   Puntuación : 65
-  Dominio    : 94.130.33.171:8089
-  URL        : http://94.130.33.171:8089/37/index.m3u8
+  Dominio    : 85.237.89.70:9590
+  URL        : http://85.237.89.70:9590/uk-s/TLC/index.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
@@ -13971,16 +13565,14 @@ Ganador
        +5  HTTP
 
 Perdedor
-  Puntuación : 55
-  Dominio    : 212.5.144.156
-  URL        : http://212.5.144.156/tnt/index.m3u8
+  Puntuación : 50
+  Dominio    : turnerlive.warnermediacdn.com
+  URL        : https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
   Detalle:
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +20  Calidad 720p
-      -10  Canal geo-blocked
-       +5  HTTP
+      +10  HTTPS
 
 --------------------------------------------------
 
@@ -15788,59 +15380,6 @@ Perdedor
 
 --------------------------------------------------
 
-Canal: Viasat Explore (Bulgaria) (1080p)
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 80
-  Dominio    : shift03.isp.bg
-  URL        : https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Viasat Explore (Bulgaria) (1080p)
-Motivo: Mayor puntuación
-
-Ganador
-  Puntuación : 80
-  Dominio    : shift03.isp.bg
-  URL        : https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 45
-  Dominio    : dtv.vol.net.ua
-  URL        : http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
---------------------------------------------------
-
 Canal: Viasat History (Bulgaria) (1080p)
 Motivo: Mayor puntuación
 
@@ -15889,33 +15428,6 @@ Perdedor
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Viasat History (Bulgaria) (1080p)
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 80
-  Dominio    : shift03.isp.bg
-  URL        : https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
       +10  HTTPS
 
 --------------------------------------------------
@@ -15993,33 +15505,6 @@ Perdedor
       +20  TVG-ID válido
       +10  Grupo identificado
       +10  Logo
-      +10  HTTPS
-
---------------------------------------------------
-
-Canal: Viasat Nature (Bulgaria) (1080p)
-Motivo: Mayor resolución
-
-Ganador
-  Puntuación : 80
-  Dominio    : shift03.isp.bg
-  URL        : https://shift03.isp.bg/ViasatNature_HD/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
-      +10  HTTPS
-
-Perdedor
-  Puntuación : 80
-  Dominio    : ranapkz.site
-  URL        : https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-      +30  Calidad 1080p
       +10  HTTPS
 
 --------------------------------------------------
@@ -16207,31 +15692,6 @@ Perdedor
       +10  Grupo identificado
       +10  Logo
       +10  HTTPS
-
---------------------------------------------------
-
-Canal: Warner TV (Czech Republic)
-Motivo: Primer canal
-
-Ganador
-  Puntuación : 45
-  Dominio    : 88.212.15.50
-  URL        : http://88.212.15.50/live/warner_tv/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
-
-Perdedor
-  Puntuación : 45
-  Dominio    : 91.235.165.117:8001
-  URL        : http://91.235.165.117:8001/play/a08h/index.m3u8
-  Detalle:
-      +20  TVG-ID válido
-      +10  Grupo identificado
-      +10  Logo
-       +5  HTTP
 
 --------------------------------------------------
 
